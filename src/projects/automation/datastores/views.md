@@ -105,6 +105,10 @@ Since a View is a read-only Table, you can use a View anywhere that you read Tab
   - Get Table Information
   - Get Datastore Value
 
+### Speeding up a View
+
+A View reads its tables every time it is queried, so its filter, its joins and the queries run against it all rely on the indexes of the tables it reads. Select **Suggest index changes** in the toolbar of the View's **Config** tab to see which indexes those tables need. See :docs-link[Suggested Index Changes]{id="projects/automation/datastores/tables/suggested_indexes"}.
+
 ### Limitations of a View
 
 Whilst a View is very similar to a Table, the main difference is that a View is read only. This means that you cannot add a row to a view or update a row in a view. If you want to update the contents of a View, you either have to update the contents from the tables that the view is made up of, or you need to update the query that was used to build the View.
