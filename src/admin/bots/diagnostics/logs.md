@@ -1,14 +1,12 @@
 # Diagnostics: Logs
 
-The Logs section follows the log of the Agent, or of one of the Bot's services, as it is written, much like `tail -f`. Lines are coloured the way they are in a console, so warnings and errors stand out.
+The log of the Agent, or of any of the Bot's services, as it is written. Lines are coloured the way they are in a console, so warnings and errors stand out.
 
 ## Following a log
 
-Choose the log to follow from the first list in the toolbar. It opens on the Agent's log, or in the Activity Designer on the log of the service that runs the activity. Services that haven't written a log yet are listed too, so you can lower their level to get one; the section waits for their file to appear.
+Every log can be followed, from `Admin` -> `Bots` and from the Activity Designer. `Admin` -> `Bots` starts on the Agent's log, and the Activity Designer starts on the log of the service running the activity. Services that haven't written a log yet are listed too, so you can lower their level to get one.
 
-New lines appear every second. The log follows on to the next day's file at midnight, and starts again from the top if the file is emptied, replaced or deleted. A note in the log tells you when this happens. If the log is written faster than it can be shown, older lines are skipped and a note says how much was skipped.
-
-Following a log never locks its file, so the service carries on writing to it and it can still be deleted.
+New lines appear within a second of being written. Services start a new log file each day, and the log moves on to the new file at midnight. If the file is emptied, replaced or deleted, the log starts again from the top of the file. A note in the log says when either happens. If lines are written faster than they can be shown, the oldest are skipped and a note says how much.
 
 > Only the most recent 5,000 lines are kept on screen. Download the log to see all of it.
 
@@ -39,7 +37,7 @@ Each service logs at a level, and only writes lines at that level and above:
 | `Error` | Failures. |
 | `Fatal` | Failures that stop the service. |
 
-Services log at `Warning` and above unless their level is lowered, so a quiet log can go a long time without a new line. Choosing a level from the list changes it straight away, without restarting anything, and it is kept after a restart. A note in the log says when it has changed.
+The default log level is `Warning`. A new level takes effect immediately, without restarting the service, and is kept when the service restarts.
 
 > Choose `Debug` or `Verbose` while you look into a problem, then set the level back to `Warning`. Detailed logs grow quickly and take up disk space on the Bot's machine.
 

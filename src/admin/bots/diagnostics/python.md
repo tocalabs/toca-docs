@@ -1,8 +1,18 @@
 # Diagnostics: Python Sidecar
 
-The Python sidecar is the `Python` service that runs beside the Bot and Stateless services. Many actions hand their work to it: reading text from the screen and finding images on it, browser automation, reading and writing CSV and Excel files, PDF tools, the :docs-link[Data Processor]{id="miscellaneous/data_processor"}, the clipboard, and running your own Python code. The Python Sidecar section shows the requests it has handled recently, with each request and its response, which helps when one of those actions fails or returns something unexpected.
+The Python sidecar is the `Python` service that runs beside the Bot and Stateless services. Many actions hand their work to it:
 
-Requests and responses can include screenshots several megabytes in size, so this section doesn't refresh on its own. Select the refresh button at the bottom to load the latest requests.
+- reading text from the screen and finding images on it;
+- browser automation;
+- reading and writing CSV and Excel files;
+- PDF tools;
+- the :docs-link[Data Processor]{id="miscellaneous/data_processor"};
+- the clipboard;
+- running your own Python code.
+
+This section lists the requests it has handled recently, with each request and its response, which helps when one of those actions fails or returns something unexpected.
+
+> A manual refresh is required to see new requests and responses, as they can be several megabytes in size. Use the refresh button at the bottom.
 
 ## Summary
 
@@ -11,7 +21,7 @@ Requests and responses can include screenshots several megabytes in size, so thi
 | **Sidecar** | Whether the sidecar is `Running` or `Not responding`, and the address the Bot reaches it on (`http://127.0.0.1:8282`). |
 | **Requests** | How many recent requests there are (the sidecar keeps its last 50), how many **Failed** with an error status, and the **Slowest** request and how long it took. |
 
-A sidecar that is not responding, and failed requests, are highlighted. If the Agent couldn't read the requests it says why above the list.
+If the Agent couldn't read the requests it says why above the list.
 
 ## Requests
 

@@ -1,8 +1,6 @@
 # Diagnostics: Resources
 
-The Resources section shows what the Bot's machine, its Agent and each of its services are using. It refreshes every 5 seconds, which is how often the Agent measures them, and you can refresh it straight away with the refresh button at the bottom.
-
-Figures at 90% or more, such as a nearly full disk or the machine's memory running out, are highlighted.
+What the Bot's machine, its Agent and each of its services are using. It refreshes every 5 seconds, or you can refresh it manually.
 
 ## Summary
 

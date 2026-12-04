@@ -11,4 +11,6 @@ The console clears when you navigate away from the activity tab but you can clea
 
 ## Diagnostics
 
-If an action fails in a way the console doesn't explain, the **Diagnostics** tab beside the console shows the log of the Bot or Stateless service running the activity as it is written, the requests the Python sidecar has handled and the resources the Bot's machine is using. Switch on **Show diagnostics in Activity Designer** in your profile's **Settings** to show it. See :docs-link[Bot Diagnostics]{id="admin/bots/diagnostics"}.
+If an action fails in a way the console doesn't explain, the **Diagnostics** tab beside the console shows the log of the Bot or Stateless service running the activity as it is written, the requests the Python sidecar has handled and the resources the Bot's machine is using.
+
+> Switch on **Show diagnostics in Activity Designer** in your profile's **Settings** to show the tab. See :docs-link[Bot Diagnostics]{id="admin/bots/diagnostics"}.

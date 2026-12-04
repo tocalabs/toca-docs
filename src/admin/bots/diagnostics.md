@@ -1,8 +1,6 @@
 # Bot Diagnostics
 
-Diagnostics lets you see what is happening on the machine a Bot runs on without having to log in to it. It is fetched live from the Agent, the program that installs, starts and looks after the Bot's services, so it shows the same information as the **Diagnostics** page in the Agent app itself.
-
-Use it when a Bot is slow, keeps going `Offline` or `Unknown`, or an activity fails in a way the :docs-link[Console]{id="projects/automation/activities/console"} doesn't explain.
+What is happening on the machine a Bot runs on, without having to log in to it.
 
 ## Where to find it
 
@@ -18,7 +16,7 @@ Diagnostics can also be shown in the Activity Designer, as a **Diagnostics** tab
 
 The tab is off by default. To turn it on, open your user profile, go to **Settings** and switch on **Show diagnostics in Activity Designer**.
 
-In the Activity Designer the tab has **Logs**, **Python Sidecar** and **Resources**. The **Logs** section opens on the log of the service that runs the activity: the `Bot` log for a GUI Bot or GUI Bot Pool, and the `Stateless` log for a Stateless Bot. It only asks the Agent for information while the tab is open.
+In the Activity Designer the tab has **Logs**, **Python Sidecar** and **Resources**. The **Logs** section starts on the log of the service that runs the activity: the `Bot` log for a GUI Bot or GUI Bot Pool, and the `Stateless` log for a Stateless Bot. Any other log can be picked from the list. It only asks the Agent for information while the tab is open.
 
 > For a Stateless activity the tab shows the Agent of the Stateless service that is free at the time. If a Bot is not selected, or its Agent is not running, the tab says so instead.
 

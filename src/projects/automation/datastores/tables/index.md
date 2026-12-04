@@ -15,7 +15,7 @@ An `Index` is a database object that improves the speed of data retrieval operat
 - Not all queries benefit from indexes, especially small tables where a full table scan is just as fast.
 
 ## Finding the indexes a table needs
-Select **Suggest index changes** in the toolbar of a table's **Indexes** tab to check the queries saved in your activities, app pages and views against the table's indexes. It recommends the indexes to add, explains the queries no index can help, and lists the indexes nothing uses. See :docs-link[Suggested Index Changes]{id="projects/automation/datastores/tables/suggested_indexes"}.
+Toca can check the queries saved in your activities, app pages and views against a table, and suggest indexes to add or remove. Select **Suggest index changes** in the toolbar while the table's **Indexes** tab is open. See :docs-link[Suggested Index Changes]{id="projects/automation/datastores/tables/suggested_indexes"}.
 
 ## Index Types
 

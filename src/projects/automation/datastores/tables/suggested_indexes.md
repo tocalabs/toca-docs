@@ -1,6 +1,6 @@
 # Suggested Index Changes
 
-A query that filters or sorts on a column without an :docs-link[Index]{id="projects/automation/datastores/tables/index"} has to read every row of the table, which gets slower as the table grows. **Suggested index changes** checks the queries saved in your activities, app pages and views against a table's indexes and tells you:
+:docs-link[Indexes]{id="projects/automation/datastores/tables/index"} can dramatically improve the speed of table queries. Without them a query has to read every row of the table, which gets slower as the table grows. **Suggested index changes** checks the queries in your apps, automation and views so it can tell you:
 
 - which indexes to add, and the queries each one would speed up;
 - which queries no index can help, and why;

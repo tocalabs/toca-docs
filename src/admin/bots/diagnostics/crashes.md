@@ -1,6 +1,6 @@
 # Diagnostics: Service Crashes
 
-The Service Crashes section shows how often each of the Bot's services has crashed, how the Agent is recovering them, and a report for each crash that helps you find out why.
+A list of how often each of the Bot's services has crashed, how the Agent is recovering them, and a report for each crash to help you find out why.
 
 ## How the Agent recovers a service
 
@@ -15,8 +15,6 @@ If the Agent itself crashes it is started again, and records the crash when it s
 | **Crashes** | How many crashes there have been in the last 24 hours and across how many services, and how many are recorded in all. |
 | **Restarts** | How many services have had their restarts **Suspended**, and which, and how many are **Pending**, waiting to be started again after a crash. |
 
-Suspended restarts and crashes in the last 24 hours are highlighted, as they need looking at.
-
 ## Services
 
 A row for each service that has crashed, with:
@@ -26,13 +24,13 @@ A row for each service that has crashed, with:
 - **Last crash**: how long ago it last crashed;
 - **Ran for**: how long it ran before its last crash, or `Did not start` if it crashed while starting.
 
-Select the reset button at the end of a row to delete that service's recorded crashes, with their reports and memory dumps, and start counting its crashes again. **Reset All Crashes** does the same for every service. You are asked to confirm first, as this can't be undone.
+The reset button at the end of a row deletes that service's recorded crashes, with their reports and memory dumps, and starts counting its crashes again. **Reset All Crashes** does the same for every service. You are asked to confirm first, as this can't be undone.
 
 > Resetting a service's crashes is useful once you have fixed the cause, so that new crashes stand out and its crash count starts again from zero.
 
 ## Crash History
 
-Every recorded crash, newest first. Choose a service from the list beside the heading to only see that service's crashes. Each crash shows when it happened, the service and its version, how long it ran, its exit code, how many times in a row it had crashed, and its **Outcome**:
+Every recorded crash, newest first, filterable by service. Each crash's **Outcome** is one of:
 
 | Outcome | Meaning |
 | :--- | :--- |
@@ -43,19 +41,19 @@ Every recorded crash, newest first. Choose a service from the list beside the he
 
 ## Crash reports
 
-Select a crash to open its report below the history. It shows:
+Each crash report shows:
 
 - the service's version, how long it ran, its exit code and how many crashes there had been in a row and in the crash window;
 - whether a memory dump was kept;
 - the CPU and memory the service and the machine were using just before the crash;
-- **Console output**: what the service wrote just before it crashed, which usually includes the error. Error lines are highlighted;
+- **Console output**: what the service wrote just before it crashed, which usually includes the error;
 - **Log**: the end of the service's log file;
 - **Resources in the last minute**: the service's CPU, memory and process count as they were measured in the minute before the crash.
 
 Crashes recorded by an older Agent may have no report.
 
-### Downloading a crash bundle
+### Download Crash Bundle
 
-Select **Download Crash Bundle** to download a zip of the report, the service's log for that day up to the crash, and its memory dump. The Agent uploads the bundle to the platform's file store, so it may take a moment for a large dump.
+A downloadable zip of the report, the service's log for that day up to the crash, and its memory dump. The Agent uploads the bundle to the platform's file store first, so a large dump may take a moment.
 
 Memory dumps are about the size of the memory the service was using, so only each service's 3 most recent crashes keep theirs. Send the crash bundle to Toca.io support if you need help finding the cause of a crash.
